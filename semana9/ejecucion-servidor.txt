@@ -1,0 +1,16 @@
+Que ocurre al ejecutar node server.js:
+Al ejecutar este comando, Node.js inicia el archivo server.js y pone en marcha el servidor Express, 
+dejandolo activo y a la espera de solicitudes.
+
+Mensaje que aparece en la terminal:
+La terminal muestra el mensaje "Servidor ejecutandose en puerto 3000", confirmando que el servidor 
+arranco correctamente y esta escuchando en ese puerto.
+
+Que sucede al visitar la ruta /estado:
+Al visitar esta ruta, el servidor responde con un objeto JSON que indica el estado actual del servicio.
+
+Ejemplo de respuesta obtenida:
+{
+  "estado": "Servidor funcionando",
+  "servicio": "API comunitaria"
+}

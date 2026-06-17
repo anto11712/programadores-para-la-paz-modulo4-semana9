@@ -1,0 +1,13 @@
+Es fundamental que las plataformas tecnologicas usadas por las comunidades funcionen de manera estable 
+y segura, ya que muchas veces gestionan informacion importante para la vida diaria de las personas.
+Si un servidor se cae con frecuencia, los ciudadanos pierden la posibilidad de consultar o reportar 
+informacion justo cuando mas la necesitan. La estabilidad tambien genera confianza, ya que una 
+comunidad dificilmente seguira usando una herramienta que falla constantemente o pierde datos. 
+Monitorear el servidor y revisar los logs permite detectar errores a tiempo, antes de que afecten 
+gravemente el funcionamiento del servicio. Ademas, un servidor seguro protege la informacion sensible 
+de los usuarios, evitando que terceros malintencionados puedan acceder o alterar los datos. En procesos 
+participativos, la disponibilidad continua del servicio es clave, porque los reportes o solicitudes 
+pueden llegar en cualquier momento. Un entorno servidor bien configurado, con buenas practicas de 
+seguridad y monitoreo, reduce el riesgo de interrupciones y fortalece la sostenibilidad del proyecto 
+en el tiempo. En conclusion, la estabilidad y seguridad del servidor no son detalles tecnicos menores, 
+sino condiciones esenciales para que una plataforma comunitaria sea confiable y util a largo plazo.
